@@ -10,13 +10,6 @@
   <a href="https://apps.apple.com/kr/app/id6832243553"><img src="images/jangbom.png" alt="장봄, 알뜰 끼니 장보기. 싼 재료부터 보고 메뉴를 정하게" width="32%"></a>
 </p>
 
-### 코드
-
-**[leftover-planner](https://github.com/bolo-ong/leftover-planner)**<br>
-몇 끼를 어떻게 묶어 사야 재료가 덜 남는지 계산합니다. 장봄에서 쓰는 방식을 따로 정리했습니다.
-
-앱 코드는 비공개입니다. 보고 싶으시면 메일 주세요.
-
 ### 쓰는 기술
 
 | | |
